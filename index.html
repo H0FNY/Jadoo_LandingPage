@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadoo</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="fontawesome/css/all.css">
+    <link rel="stylesheet" href="fontawesome/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+        body {
+            color: #212832;
+            background-color: #FFFFFF;
+            font-family: "lexend";
+        }
+    </style>
+</head>
+<!-- mobile < 480
+    tablet <834
+    des <1440
+-->
+
+<body>
+    <header class="flex flex-col relative overflow-hidden">
+        <img src="imgs/Decore.svg" alt="" class="absolute top-[-15%] right-[-20%] -z-[10] ">
+        <nav class="flex justify-between items-center w-full py-5 relative px-[16px] md:px-[25px] lg:px-[100px]">
+            <div class="w-24">
+                <img src="imgs/Logo.svg" alt="Logo">
+            </div>
+            <button id="menu-btn" class="text-3xl text-[#181E4B]  focus:outline-none lg:hidden">
+                ☰
+            </button>
+            <!-- Nav links -->
+            <div id="menu" class="hidden flex flex-col justify-around h-[600px] 
+                    font-normal absolute  top-0 right-0 w-full  bg-white  
+                    px-6 shadow-lg  z-50 transition-all duration-300 
+                    lg:flex lg:flex-row lg:bg-transparent lg:h-fit lg:shadow-none lg:static lg:w-auto lg:items-center lg:gap-[40px]">
+                <div id="closee" class="flex justify-end lg:hidden">
+                    <i class="fa-solid fa-xmark text-[40px]"></i>
+                </div>
+                <a href="#" class="hover:text-[#DF6951]">Destinations</a>
+                <a href="#" class="hover:text-[#DF6951]">Hotels</a>
+                <a href="#" class="hover:text-[#DF6951]">Flights</a>
+                <a href="#" class="hover:text-[#DF6951]">Bookings</a>
+                <a href="#" class="hover:text-[#DF6951]">Login</a>
+                <a href="#"
+                    class="border border-[#212832] rounded-md text-center hover:border-[#DF6951] py-1 px-2 w-fit hover:bg-[#DF6951] hover:text-white transition">
+                    Sign up
+                </a>
+                <a href="#" id="lang" class="hover:text-[#DF6951] font-[12px]">EN</a>
+            </div>
+        </nav>
+        <div class="flex flex-col justify-center items-center w-[100%] px-[16px] 
+        md:flex-row md:px-[25px]
+        lg:px-[100px] lg:justify-between">
+            <div class="flex flex-col py-[30px] gap-[20px] w-[100%] justify-center items-center text-center relative  
+            md:items-start md:text-start
+            md:w-[50%]
+            lg:w-[55%]">
+                <span class="text-[#DF6951] text-[16px] font-semibold">Best Destinations around the world</span>
+                <span class="text-[#181E4B] text-[40px]/14 font-[Volkhov] font-black lg:text-[70px]/23">Travel, enjoy and live a
+                    new and full life</span>
+                <span class="text-[#DF6951] text-[12px] font-light lg:pr-[70px]">Built Wicket longer admire do barton vanity itself
+                    do in it. Preferred to sportsmen it engrossed listening. Park gate sell they west hard for the.</span>
+                <div class="flex flex-row items-center justify-center lg:justify-start  w-[100%] gap-[40px]">
+                    <button class="rounded-lg border-none bg-[#F1A501] text-[#FFF] py-[10px] px-[15px] shadow-xl shadow-[#F1A501]/10 w-fit">
+                        Find Out More</button>
+                    <div>
+                        <button class=" rounded-[50%] py-[8px] px-[15px] border-none bg-[#DF6951] text-[#FFF] shadow-xl shadow-[#DF6951]/10"><i class="fa-solid fa-play"></i></button>
+                    <span class=" text-[#686D77]">Play Demo</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-row relative md:w-[50%] lg:w-[45%]">
+                <img src="imgs/Traveller 1.svg" alt="">
+                <img src="imgs/plane.svg" alt="" class="absolute top-[35%] right-[-7%] scale-75 ">
+                <img src="imgs/plane.svg" alt="" class="absolute top-[-5%] left-[10%] scale-75">
+            </div>
+        </div>
+    </header>
+
+
+
+    <div class=" flex flex-col justify-center items-center px-[16px] py-[50px] gap-[30px] relative md:px-[25px] lg:px-[100px]">
+        <p class="text-[#717171] text-[14px] font-light">CATEGORY</p>
+        <h1 class="text-[#4D4D4D] text-[40px]/12 font-[Volkhov] font-black text-center
+        lg:text-[50px]/12 ">We Offer Best Services</h1>
+
+        <div class="grid grid-cols-1 gap-[25px] justify-center mt-[50px] w-[100%] items-center
+        md:grid-cols-2
+        lg:grid-cols-4 ">
+            <div class="card group relative flex flex-row justify-center">
+                <div class="flex flex-col gap-[25px] bg-white justify-center items-center hover:shadow-lg w-[70%] lg:w-full px-[10px] py-[40px] rounded-[10px] text-center">
+                    <img src="imgs/Group 48.svg" alt="">
+                    <h2 class="text-[#4D4D4D] text-[24px] font-bold">Calculated Weather</h2>
+                    <p class="text-[#717171] text-[20px] font-light">Built Wicket longer admire do barton vanity itself
+                        do in it.</p>
+                </div>
+                <img src="imgs/Rectangle 157.svg" alt=""
+                    class="opacity-0 transition duration-400  group-hover:opacity-100 absolute left-[25px] bottom-[-40px] z-[-10] scale-70 md:left-[5px] lg:left-[-35px]">
+            </div>
+            <div class="card group relative flex flex-row justify-center">
+                <div class="flex flex-col gap-[25px] bg-white justify-center items-center hover:shadow-lg w-[70%] lg:w-full px-[10px] py-[40px] rounded-[10px] text-center">
+                    <img src="imgs/plane_best-flights.svg" alt="" class="w-[40%]">
+                    <h2 class="text-[#4D4D4D] text-[24px] font-bold">Best Flights</h2>
+                    <p class="text-[#717171] text-[20px] font-light">Engrossed listening. Park gate sell they west hard
+                        for the.</p>
+                </div>
+                <img src="imgs/Rectangle 157.svg" alt=""
+                    class="opacity-0 transition duration-400  group-hover:opacity-100 absolute left-[25px] bottom-[-40px] z-[-10] md:left-[5px] scale-70 lg:left-[-35px]">
+            </div>
+            <div class="card group relative flex flex-row justify-center">
+                <div
+                    class="flex flex-col gap-[25px] bg-white justify-center items-center hover:shadow-lg w-[70%] lg:w-full px-[10px] py-[40px] rounded-[10px] text-center">
+                    <img src="imgs/Group 50.svg" alt="">
+                    <h2 class="text-[#4D4D4D] text-[24px] font-bold">Local Events</h2>
+                    <p class="text-[#717171] text-[20px] font-light">Barton vanity itself do in it. Preferd to men it
+                        engrossed listening. </p>
+                </div>
+                <img src="imgs/Rectangle 157.svg" alt=""
+                    class="opacity-0 transition duration-400  group-hover:opacity-100 absolute left-[25px] bottom-[-40px] z-[-10] scale-70 md:left-[5px] lg:left-[-35px]">
+            </div>
+            <div class="card group relative flex flex-row justify-center">
+                <div
+                    class="flex flex-col gap-[25px] bg-white justify-center items-center hover:shadow-lg w-[70%] lg:w-full px-[10px] py-[40px] rounded-[10px] text-center">
+                    <img src="imgs/Group 49.svg" alt="">
+                    <h2 class="text-[#4D4D4D] text-[24px] font-bold">Customization</h2>
+                    <p class="text-[#717171] text-[20px] font-light">We deliver outsourced aviation services for
+                        military customers</p>
+                </div>
+                <img src="imgs/Rectangle 157.svg" alt=""
+                    class="opacity-0 transition duration-400  group-hover:opacity-100 absolute left-[25px] bottom-[-40px] z-[-10] scale-70 md:left-[5px] lg:left-[-35px]">
+            </div>
+
+        </div>
+        <img src="imgs/Group 4.svg" alt="" class="absolute top-[0px] right-[0px] z-[-1] scale-60 ">
+
+    </div>
+
+
+    <div class=" flex flex-col justify-center items-center px-[16px] py-[50px] gap-[30px] relative md:px-[25px] lg:px-[100px]">
+        <p class="text-[#717171] text-[14px] font-light">Top Selling</p>
+        <h1 class="text-[#4D4D4D] text-[40px] font-[Volkhov] font-black 
+        lg:text-[50px]/12">Top Destinations</h1>
+
+        <div class="flex flex-col gap-[25px] justify-center mt-[50px]  w-[100%] items-center lg:flex-row lg:gap-[50px]">
+            <div
+                class="flex flex-col  justify-center items-center shadow-lg h-[500px] w-[70%] rounded-[20px] text-center overflow-hidden">
+                <div style="background-image: url(imgs/Rectangle14.png);" class="h-[80%] w-[100%] bg-cover bg-top ">
+                </div>
+                <div
+                    class="flex flex-col h-[20%] bg-white w-[100%] rounded-b-[20px] gap-[10px] px-[20px] py-[15px] font-light text-[#5E6282]">
+                    <div class="flex flex-row justify-between ">
+                        <span class="">Rome, Italty</span>
+                        <span>$5,42k</span>
+                    </div>
+                    <div class="flex flex-row justify-start items-center gap-2">
+                        <i class="fa-solid fa-location-arrow text-black"></i>
+                        <span>10 Days Trip</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="flex flex-col  justify-center items-center shadow-lg h-[500px] w-[70%] rounded-[20px] text-center overflow-hidden">
+                <div style="background-image: url(imgs/Rectangle\ 14.png);" class="h-[80%] w-[100%] bg-cover bg-top ">
+                </div>
+                <div
+                    class="flex flex-col h-[20%] bg-white w-[100%] rounded-b-[20px] gap-[10px] px-[20px] py-[15px] font-light text-[#5E6282]">
+                    <div class="flex flex-row justify-between">
+                        <span class="">London, UK</span>
+                        <span>$4.2k</span>
+                    </div>
+                    <div class="flex flex-row justify-start items-center gap-2">
+                        <i class="fa-solid fa-location-arrow text-black"></i>
+                        <span>12 Days Trip</span>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="flex flex-col  justify-center items-center shadow-lg h-[500px] w-[70%] rounded-[20px] text-center overflow-hidden">
+                <div style="background-image: url(imgs/Rectangle\ 14\ \(1\).png);"
+                    class="h-[80%] w-[100%] bg-cover bg-top"></div>
+                <div
+                    class="flex flex-col h-[20%] bg-white w-[100%] rounded-b-[20px] gap-[10px] px-[20px] py-[15px] font-light text-[#5E6282]">
+                    <div class="flex flex-row justify-between ">
+                        <span class="">Full Europe</span>
+                        <span>$15k</span>
+                    </div>
+                    <div class="flex flex-row justify-start items-center gap-2">
+                        <i class="fa-solid fa-location-arrow text-black"></i>
+                        <span>28 Days Trip</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        <img src="imgs/Decore (2).svg" alt="" class="absolute bottom-[80px] right-[240px] scale-75 z-[-1] lg:right-[40px]">
+    </div>
+
+
+    <div class=" flex flex-col justify-between items-center w-[100%] px-[16px] py-[50px] relative lg:flex-row md:px-[25px] lg:px-[100px]">
+        <div class="flex flex-col items-center justify-center w-[100%] gap-[20px] pb-[30px] lg:items-start lg:w-[80%]">
+            <p class="text-[#717171] text-[14px] font-light">Easy and Fast</p>
+            <h1 class="text-[#14183E] text-[40px]/12 font-[Volkhov] text-center lg:text-start lg:text-[60px]/16">
+                Book your next trip in 3 easy steps
+            </h1>
+            <div class="flex flex-row justify-center items-center w-[80%] gap-[20px] p-[20px]  bg-white rounded-lg shadow-lg">
+                <div class="p-[15px] bg-[#F0BB1F] rounded-[12px] w-fit h-fit">
+                    <img src="imgs/selection 1.svg" alt="" class="scale-200">
+                </div>
+                <div class="flex flex-col justify-center items-start ">
+                    <span class="text-[16px] font-bold">
+                        Choose Destination
+                    </span>
+                    <span class="text-[12px] font-light">
+                        Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. 
+                    </span>
+                </div>
+            </div>
+            <div class="flex flex-row justify-center items-center w-[80%] gap-[20px] p-[20px]  bg-white rounded-lg shadow-lg">
+                <div class="p-[15px] bg-[#F15A2B] rounded-[12px] w-fit h-fit">
+                    <img src="imgs/water-sport 1.svg" alt="" class="scale-200">
+                </div>
+                <div class="flex flex-col justify-center items-start ">
+                    <span class="text-[16px] font-bold">
+                        Choose Destination
+                    </span>
+                    <span class="text-[12px] font-light">
+                        Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. 
+                    </span>
+                </div>
+            </div>
+            <div class="flex flex-row justify-center items-center w-[80%] gap-[20px] p-[20px]  bg-white rounded-lg shadow-lg">
+                <div class="p-[15px] bg-[#006380] rounded-[12px] w-fit h-fit">
+                    <img src="imgs/taxi 1.svg" alt="" class="scale-200">
+                </div>
+                <div class="flex flex-col justify-center items-start ">
+                    <span class="text-[16px] font-bold">
+                        Choose Destination
+                    </span>
+                    <span class="text-[12px] font-light">
+                        Lorem ipsum dolor sit amet, consectetur 
+adipiscing elit. Urna, tortor tempus. 
+                    </span>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col justify-center items-center w-[100%] text-[#84829A] relative">
+            <div
+                class="flex flex-col justify-center items-start p-[30px] w-[80%] gap-[10px] bg-white rounded-[30px]  shadow-md lg:w-[60%]">
+                <img src="imgs/Rectangle 17.svg" alt="" class="w-[100%] mb-[20px]">
+                <span class="text-black text-[20px]">Trip To Greece</span>
+                <span class="text-[15px]">14-29 June | by Robbin joseph</span>
+                <img src="imgs/OPTIONS.svg" alt="" class="scale-90 my-[10px]">
+                <div class="flex flex-row justify-between items-center w-[100%]">
+                    <div class="flex flex-row gap-2 justify-start items-center">
+                        <i class="fa-solid fa-building"></i>
+                        <span>24 people going</span>
+                    </div>
+                    <i class="fa-regular fa-heart"></i>
+                </div>
+
+            </div>
+            <div
+                class="flex flex-row bg-white gap-3 shadow-lg rounded-xl p-[15px] items-start justify-center absolute right-[0] bottom-[15%]">
+                <img src="imgs/Mask Group.svg" alt="" class="scale-90">
+                <div class="flex flex-col gap-[2px] w-[90%]">
+                    <span>Ongoing</span>
+                    <span>Trip to rome</span>
+                    <span>
+                        <span>40%</span>
+                        completed
+                    </span>
+                    <div class="relative bg-[#F5F5F5] w-[100%] h-[5px] rounded-md ">
+                        <div class="absolute bg-[#8A79DF] w-[60%] h-[5px] rounded-md"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <div class=" flex flex-col justify-between items-center w-[100%] px-[16px] py-[50px]  md:px-[25px] lg:px-[100px] lg:flex-row lg:gap-[35px]">
+        <div class=" flex flex-col items-center justify-center w-[100%] gap-[20px] pb-[30px] lg:w-[50%] lg:items-start">
+            <p class="text-[#717171] text-[14px] font-light">Testimonials</p>
+            <h1 class="text-[#14183E] text-[40px]/12 font-[Volkhov] text-center lg:text-start lg:text-[50px]/16">
+                What people say about Us.
+            </h1>
+        </div>
+        <div class="flex flex-col justify-center items-end gap-[20px] bg-white w-[80%] text-[#84829A]  rounded-lg shadow-lg p-[15px] ">
+            <div class="flex flex-row  items-center w-[100%] gap-[15px]">
+                <div class="w-[17%] md:w-[15%] lg:w-[11%]"><img src="imgs/Image.svg" alt="" class="w-[100%] "></div>
+                <span class="w-[78%]">“On the Windows talking painted pasture yet its express parties use. Sure last upon he same as knew next. Of believed or diverted no.”</span>
+            </div>
+            <div class="flex flex-col justify-start text-start">
+                <span>Mike taylor</span>
+                <span>Lahore, Pakistan</span>
+            </div>
+        </div>
+    </div>
+
+
+    <div class="w-full flex flex-row justify-center">
+        <div class="grid grid-cols-1 justify-center items-center gap-[30px] w-[50%] px-[16px] py-[50px] md:px-[25px] md:grid-cols-3 md:w-[75%] lg:px-[100px] lg:grid-cols-5 lg:w-full ">
+        <img src="imgs/Egyptair-Logo-2010.svg.png" alt="" class=" grayscale hover:grayscale-0 transition duration-300 hover:bg-white hover:shadow-lg rounded-lg p-[15px]">
+        <img src="imgs/Alitalia_logo_2017.png" alt="" class=" grayscale hover:grayscale-0 transition duration-300 hover:bg-white hover:shadow-lg rounded-lg p-[15px]">
+        <img src="imgs/expedia-logo-png-transparent.png" alt="" class=" grayscale hover:grayscale-0 transition duration-300 hover:bg-white hover:shadow-lg rounded-lg p-[15px]">
+        <img src="imgs/qantas-logo-png-transparent.png" alt="" class=" grayscale hover:grayscale-0 transition duration-300 hover:bg-white hover:shadow-lg rounded-lg p-[15px]">
+        <img src="imgs/Jetstar_Airways-Logo.wine.png" alt="" class=" grayscale hover:grayscale-0 transition duration-300 hover:bg-white hover:shadow-lg rounded-lg p-[15px]">
+    </div>
+    </div>
+
+
+    <div class="w-[100%] px-[16px] py-[50px] md:px-[25px] lg:px-[100px]">
+        <div class="flex flex-col justify-between items-center gap-[30px]  p-[25px] rounded-ss-[50px] rounded-[20px] bg-[#DFD7F9]">
+        <span class="text-center text-[20px] text-[#5E6282] font-semibold">
+            Subscribe to get information, latest news and other interesting offers about Jadoo
+        </span>
+        <div class="flex flex-row">
+            <input type="text" placeholder="Enter Your Email" class="px-[15px] py-[5px] bg-white rounded-ss-md rounded-es-md">
+        <button class="px-[15px] py-[5px] bg-gradient-to-b from-[#FF946D] to-[#FF7D68] rounded-ee-md rounded-se-md text-white">
+            Subscribe
+        </button>
+        </div>
+    </div>
+    </div>
+
+
+    <div class="w-[100%] px-[16px] py-[50px] md:px-[25px] lg:px-[100px]">
+        <div class="flex flex-col items-center gap-[20px] text-[#5E6282] md:items-start md:flex-row md:justify-between ">
+            <div class="flex flex-col justify-start items-center text-center gap-[10px] w-fit md:items-start md:text-start md:w-[30%]">
+                <img src="imgs/Logo.svg" alt="" class="w-[50%]">
+                <span class="font-light ">Book your trip in minute, get full Control for much longer.</span>
+            </div>
+            <div class="flex flex-col justify-start items-center gap-[10px] w-fit md:items-start md:text-start">
+                <h2 class="text-[20px] text-black font-bold pb-[20px]">Company</h2>
+                <span class="font-light ">About</span>
+                <span class="font-light ">Careers</span>
+                <span class="font-light ">Mobile</span>
+            </div>
+            <div class="flex flex-col justify-start items-center gap-[10px] w-fit md:items-start md:text-start">
+                <h2 class="text-[20px] text-black font-bold pb-[20px]">Contact</h2>
+                <span class="font-light ">Help/FAQ</span>
+                <span class="font-light ">Press</span>
+                <span class="font-light ">Affilates</span>
+            </div>
+            <div class="flex flex-col justify-start items-center gap-[10px] w-fit md:items-start md:text-start">
+                <h2 class="text-[20px] text-black font-bold pb-[20px]">More</h2>
+                <span class="font-light ">Airlinefees</span>
+                <span class="font-light ">Airline</span>
+                <span class="font-light ">Low fare tips</span>
+            </div>
+            
+            <div class="flex flex-col justify-center items-center gap-[10px] pt-[20px] md:p-0">
+                <img src="imgs/Outbound.svg" alt="">
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <script>
+        const menuBtn = document.getElementById("menu-btn");
+        const menu = document.getElementById("menu");
+
+        menuBtn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+        });
+
+        const closebtn = document.getElementById("closee");
+        closebtn.addEventListener("click", () => {
+            menu.classList.toggle("hidden");
+
+        });
+
+        const langbtn = document.getElementById("lang");
+        langbtn.addEventListener("click",()=>{
+            if(langbtn.textContent=="EN")
+                langbtn.textContent="AR"
+            else
+                langbtn.textContent="EN"
+        })
+    </script>
+</body>
+
+</html>
